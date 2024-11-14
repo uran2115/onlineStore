@@ -1,0 +1,2 @@
+[*.{js,jsx,html,cs}]
+charset = utf-8
